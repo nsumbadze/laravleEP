@@ -1,5 +1,6 @@
 {
     "$schema": "https://json.schemastore.org/package.json",
+    "name": "laravel-vue-starter",
     "private": true,
     "type": "module",
     "scripts": {
@@ -12,6 +13,7 @@
     "devDependencies": {
         "@eslint/js": "^9.35.0",
         "@tailwindcss/vite": "^4.0.0",
+        "@vitejs/plugin-vue": "^6.0.1",
         "@vue/eslint-config-prettier": "^10.2.0",
         "axios": "^1.11.0",
         "concurrently": "^9.0.1",
@@ -27,6 +29,6 @@
     },
     "dependencies": {
         "@inertiajs/vue3": "^2.1.5",
-        "@vitejs/plugin-vue": "^6.0.1"
+        "vue": "^3.5.21"
     }
 }

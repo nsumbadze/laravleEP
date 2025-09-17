@@ -1,16 +1,14 @@
-/* .eslintrc.cjs */
-module.exports = {
-    root: true,
-    env: { browser: true, es2022: true, node: true },
-    extends: [
-        "eslint:recommended",
-        "plugin:vue/vue3-recommended",
-        "@vue/eslint-config-prettier",
-    ],
-    parserOptions: { ecmaVersion: "latest", sourceType: "module" },
-    rules: {
-        "vue/multi-word-component-names": "off",
-        "no-unused-vars": ["warn", { argsIgnorePattern: "^_" }],
+import js from '@eslint/js';
+import vue from 'eslint-plugin-vue';
+import globals from 'globals';
+import prettier from 'eslint-config-prettier';
+
+export default [
+    js.configs.recommended,
+    ...vue.configs['flat/recommended'],
+    {
+        languageOptions: { globals: globals.browser },
+        rules: { 'vue/multi-word-component-names': 'off' },
     },
-    ignorePatterns: ["public/build/**", "vendor/**", "node_modules/**"],
-};
+    prettier,
+];
